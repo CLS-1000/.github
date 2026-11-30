@@ -6,53 +6,7 @@ CLS-1000 turns public records into traceable civic briefings. It collects primar
 
 ### [How the System Fits Together]
 
-```mermaid
-flowchart LR
-    subgraph SRC["Public sources"]
-        S1["Legislature and courts"]
-        S2["Campaign finance and filings"]
-        S3["News and open feeds"]
-        S4["Threat intel feeds"]
-    end
-
-    subgraph ENG["Collectors (one repo each)"]
-        E1["spec-1<br/>harvest + 4-gate triage"]
-        E2["proc_track<br/>legislative process"]
-        E3["gatepost<br/>signed evidence packs"]
-        E4["threat-signal-console<br/>cyber triage"]
-    end
-
-    subgraph DESK["Editorial desk (internal)"]
-        D1["Seal<br/>exact bytes + SHA-256"]
-        D2["Triage gates<br/>dedupe · authority ·<br/>corroboration · freshness"]
-        D3["Draft<br/>World State Brief ·<br/>Field Dossier · Case File"]
-        D4["Publication gates<br/>citations · quotes ·<br/>sources · PII"]
-        D5(["Human sign-off"])
-    end
-
-    subgraph PUB["Public"]
-        P1["notitia-civica-ux<br/>reports + Oregon tracker"]
-    end
-
-    S1 --> E1
-    S1 --> E2
-    S2 --> E1
-    S3 --> E1
-    S4 --> E4
-    E1 --> D1
-    E2 --> D1
-    E3 --> D1
-    E4 --> D1
-    D1 --> D2 --> D3 --> D4 --> D5
-    D5 -->|signed only| P1
-    M["Local model<br/>(advisory notes only)"] -.-> D2
-    M -.-> D3
-
-    classDef human fill:#EA580C,stroke:#EA580C,color:#fff
-    classDef advisory stroke-dasharray:4 3
-    class D5 human
-    class M advisory
-```
+<img src="system-diagram.svg" alt="CLS-1000 system diagram: public sources to collectors to the editorial desk, human sign-off, then the public site" width="100%">
 
 Solid arrows carry records. The dashed lines are advisory: the local model writes notes but never decides what passes. Nothing reaches the public site without the human sign-off.
 
