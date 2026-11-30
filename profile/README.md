@@ -1,19 +1,23 @@
-# CLS-1000 {NOTIITA CIVICA} by [switchboard]
+# SPEC-1 UI Demo
 
-Public-interest civic intelligence, deterministic signal triage, and tamper-evident audit tooling.
+Self-contained demo of the improved SPEC-1 desks. **No server, no API key.**
 
-## Public Repositories
+Open any HTML file in a browser:
 
-| Repository | Focus |
-| --- | --- |
-| [`notitia-civica-ux`](https://github.com/CLS-1000/notitia-civica-ux) | **Notitia Civica** — verified public-records reporting with signed evidence ([live site](https://cls-1000.github.io/notitia-civica-ux/)) |
-| [`threat-signal-console`](https://github.com/CLS-1000/threat-signal-console) | Cyber threat signal triage through four transparent gates with analyst verdicts and a hash-chained audit log |
-| [`gatepost`](https://github.com/CLS-1000/gatepost) | Audit compliance and offline cryptographic chain verification |
-| [`proc_track`](https://github.com/CLS-1000/proc_track) | Procedural and legislative state tracking |
-| [`github`](https://github.com/CLS-1000/github) | Interactive SPEC-1 system demo on sample data |
+| File | Desk |
+|------|------|
+| `index.html` | Triage — funnel, runs, 12 mock intelligence records, detail drawer |
+| `legislative.html` | Legislative — Oregon measures + interim committees, brief pane |
+| `narrative.html` | Narrative — drafts, publication gate, release dialog |
 
-## Operating Principles
+## Features you can click
 
-- **Evidence first**: every published claim links to sealed primary-source records.
-- **Deterministic gates**: automated triage flags leads; human editorial review and sign-off are required before publication.
-- **Verifiable custody**: append-only audit logs and offline-verifiable provenance chains.
+- **Triage**: filter by tier / classification / priority, open any row for gates + reasoning + raw JSON
+- **Legislative**: kind toggles (All / Measures / Interim / Other states), expand rows for model reasoning
+- **Narrative**: generate (simulated), switch drafts, open release confirmation
+
+Navigation links between the three files work when they sit in the same folder. Keep `shared.css` and `polish.js` beside them: `polish.js` adds the UTC mission clock and the one-time count-up on the readouts.
+
+## Design
+
+Uses the `shared.css` design system (dark terminal, teal accent, IBM Plex, status badges), with a polish layer at the end of the file: deep-space console surfaces, a warm amber lamp accent, Oxanium readout numerals, spring-loaded controls and gauge bars that fill when a record opens. Motion is skipped for anyone who has reduced motion turned on.
