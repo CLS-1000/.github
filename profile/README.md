@@ -10,20 +10,30 @@ CLS-1000 turns public records into traceable civic briefings. It collects primar
 
 Solid arrows carry records. The dashed lines are advisory: the local model writes notes but never decides what passes. Nothing reaches the public site without the human sign-off.
 
-### [Active Systems]
+### [Repository System Matrix]
 
-| Repository | Status | Focus |
-| --- | --- | --- |
-| [`spec-1`](https://github.com/CLS-1000/spec-1) | Active | Intelligence pipeline: harvest, four-gate triage (credibility, volume, velocity, novelty), local-model verification, hand-off to the desk |
-| [`notitia-civica-ux`](https://github.com/CLS-1000/notitia-civica-ux) | Active | **Notitia Civica**: public reports and the Oregon civic tracker ([live site](https://cls-1000.github.io/notitia-civica-ux/)) |
-| [`gatepost`](https://github.com/CLS-1000/gatepost) | Active | Signed evidence packs and offline chain verification |
-| [`proc_track`](https://github.com/CLS-1000/proc_track) | Active | Oregon legislative process tracking: vetoes, overrides, laws without signature |
-| [`threat-signal-console`](https://github.com/CLS-1000/threat-signal-console) | Active | Cyber threat signal triage with analyst verdicts and a hash-chained audit log |
-| [`github`](https://github.com/CLS-1000/github) | Demo | **SWITCHBOARD**: interactive demonstration on sample data ([open](https://cls-1000.github.io/github/)), not evidence of live reporting |
+This is the inventory of the organization's public repositories, with their status and pipeline roles. The editorial desk and some collectors live in private repositories and are not listed. "Owner / rights" is the rights holder stated in each repository's license or README; "not stated" means the repository names none. "Feeds pipeline" reflects documented code paths, not a live integration test. A published project page does not mean its application runs as a hosted service.
 
-The editorial desk (custody, gates, sign-off and publication controls) and some collectors are internal and not public.
+| Repository | Maturity | Owner / rights | Deployment state | Public-facing status | Feeds main pipeline? |
+| --- | --- | --- | --- | --- | --- |
+| [`spec-1`](https://github.com/CLS-1000/spec-1) | Beta, v0.8.0 | Matthew J. Lakamp; all rights reserved | Daily GitHub Actions triage cycle (rule-based only) writes to the `data` branch; analysis runs locally; no Pages | Public source; research engine, not a hosted service | Yes — collection and triage; the desk's intake reads the `data` branch |
+| [`proc_track`](https://github.com/CLS-1000/proc_track) | Active research/validation tool | EVASTARARCANA LLC; maintained solo; all rights reserved | Local tool; no Pages | Public source and research results | Yes — emits exchange envelopes read by the editorial desk; spec-1's CI installs it |
+| [`gatepost`](https://github.com/CLS-1000/gatepost) | Active gp-canon/1 decision-record engine and daily-brief CLI (0.1.0); Alert Audit is a prototype | Single operator; all rights reserved, license undecided | Local CLI; no Pages | Public source and offline verification tools | Yes — the desk imports its evidence packs (runtime not verified) |
+| [`threat-signal-console`](https://github.com/CLS-1000/threat-signal-console) | Functional local prototype; deployment and access control are not built | Apache License 2.0 | Local only; no Pages workflow or site | Public source; not a hosted analyst service | Yes — the desk imports its audit log (runtime not verified) |
+| [`notitia-civica-ux`](https://github.com/CLS-1000/notitia-civica-ux) | Active publication and civic tracker | Not stated | GitHub Pages; published only by the editorial desk | Live public reporting and Oregon tracker ([site](https://cls-1000.github.io/notitia-civica-ux/)) | No — publication destination |
+| [`github`](https://github.com/CLS-1000/github) | Demo | Not stated; all rights reserved | GitHub Pages | Public SWITCHBOARD demo on sample data, plus archived real SPEC-1 briefs; not live reporting | No — demo only |
+| [`CLS-1000.github.io`](https://github.com/CLS-1000/CLS-1000.github.io) | Active organization website | Not stated | GitHub Pages; daily rebuild | Public organization website | Downstream only — the daily rebuild reads published stories |
+| [`swp`](https://github.com/CLS-1000/swp) | Active local-first service-plan tool | Not stated | GitHub Pages; generated plans and diagnostic tool are local | Public project page; not a hosted repair service | No — standalone product |
+| [`cls-pod-automation`](https://github.com/CLS-1000/cls-pod-automation) | Automation suite; no commits since August 2026 | Not stated | No Pages | Public source; no hosted service identified | No — standalone Etsy/POD automation |
+| [`labeldrift`](https://github.com/CLS-1000/labeldrift) | Experimental; README is empty; has a PyPI publish workflow | Not stated | No Pages | Public source and archive; no deployed service identified | No documented connection |
+| [`cls-portfolio`](https://github.com/CLS-1000/cls-portfolio) | Portfolio/case-study site; no commits since March 2026 | Not stated | GitHub Pages | Public portfolio site | No — showcase only |
+| [`docs`](https://github.com/CLS-1000/docs) | Unmodified Mintlify starter template | MIT (Mintlify template) | No Pages | Public documentation source; no published docs site | No |
+| [`psyche-ops`](https://github.com/CLS-1000/psyche-ops) | Empty repository | Not stated | No Pages | No product surface | No |
+| [`.github`](https://github.com/CLS-1000/.github) | Organization profile and shared defaults | Not stated | No Pages | Public organization profile | No — governance/information only |
+| [`.github-private`](https://github.com/CLS-1000/.github-private) | Longer organization profile draft; repository is public | MIT (cache-22) | No Pages | No separate product surface | No |
+| [`spec-1V0.7`](https://github.com/CLS-1000/spec-1V0.7) | Archived predecessor (its README's "Production-Ready" label is out of date) | Matt Lakamp; all rights reserved | Archived; Pages workflow present but no site served | Public legacy source | No — superseded |
 
-**Live vs. sample:** only signed reports on the [Notitia Civica site](https://cls-1000.github.io/notitia-civica-ux/) are live reporting. Briefs in SWITCHBOARD and in repository samples are historical or sample material.
+**Live vs. sample:** only signed reports on the [Notitia Civica site](https://cls-1000.github.io/notitia-civica-ux/) are live reporting. Briefs in SWITCHBOARD and repository samples are historical or sample material.
 
 ### [How It Works]
 
@@ -44,15 +54,6 @@ Automation prepares records. Nothing is published without a human sign-off and c
 | `llm_rejected` | The model would not confirm it | No, it's a lead |
 | `code_verified` | The whole claim matched the sealed source word for word | Only as what the source says, never as proof an event happened |
 | `llm_verified` | Code check and model agree | Yes, after human sign-off |
-
-### [Repository Types]
-
-- **Active**: running pipelines and the public site
-- **Demo**: SWITCHBOARD and archive examples; not evidence of live reporting
-- **Reference or legacy**: historical material not wired into the current desk
-- **Internal**: private systems that need credentials or infrastructure
-
-Each README states its status: active, demo, archived, or internal.
 
 ### [Evidence and Responsible Use]
 
@@ -76,4 +77,4 @@ Suggested topics: `osint` · `public-records` · `civic-tech` · `journalism` ·
 
 ---
 
-*Last reviewed: 30 November 2026, against each repository's default branch.*
+*Last reviewed: 18 December 2026, against each repository's documentation, license, workflows and live site.*
