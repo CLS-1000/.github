@@ -17,8 +17,8 @@ def nameplate(W=1200, H=260, big=92, ty=None):
   <rect width="{W}" height="{H}" rx="10" fill="{NAVY}"/>
   <g opacity="0.55">{grid}</g>
   <rect x="48" y="{ty-big*0.78}" width="8" height="{big*0.82}" fill="{ORANGE}"/>
-  <text x="76" y="{ty}" font-family="{SANS}" font-size="{big}" font-weight="700" letter-spacing="2" fill="{WHITE}">CLS-1000</text>
-  <text x="80" y="{ty+big*0.42}" font-family="{MONO}" font-size="{big*0.21:.0f}" fill="{SOFT}">github account of <tspan fill="{ORANGE}">ominous-22</tspan> · tools, engines and research</text>
+  <text x="76" y="{ty}" font-family="{SANS}" font-size="{big}" font-weight="700" letter-spacing="2" fill="{WHITE}">[CLS-1000]</text>
+  <text x="80" y="{ty+big*0.52}" font-family="{MONO}" font-size="{big*0.21:.0f}" fill="{SOFT}">github account of <tspan fill="{ORANGE}">ominous-22</tspan> · tools, engines and research</text>
   <line x1="48" y1="{H-58}" x2="{W-48}" y2="{H-58}" stroke="{LINE}" stroke-width="1"/>
   <text x="48" y="{H-26}" font-family="{MONO}" font-size="{max(15,big*0.17):.0f}" fill="{WHITE}">{repos}</text>
   <circle cx="{W-62}" cy="{H-32}" r="6" fill="{ORANGE}"/>
