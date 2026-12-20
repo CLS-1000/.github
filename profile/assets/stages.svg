@@ -1,49 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 210" width="1200" height="210">
-<title>[The Six Stages] collect, seal, triage, investigate, review, publish</title>
-<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1C1A17"/></marker></defs>
-<rect width="1200" height="210" fill="#F7F4EC"/>
-<text x="30" y="24" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="700" letter-spacing="2.4" fill="#8A847A">AUTOMATION PREPARES · A PERSON DECIDES</text>
-<rect x="30" y="40" width="168" height="140" rx="4" fill="#FFFFFF" stroke="#D8D2C4" stroke-width="1"/>
-<text x="46" y="86" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="38" font-weight="700" fill="#1C1A17">01</text>
-<line x1="46" y1="100" x2="86" y2="100" stroke="#1C1A17" stroke-width="1.4"/>
-<text x="46" y="124" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#1C1A17">COLLECT</text>
-<text x="46" y="146" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="12.5" fill="#1C1A17">Public records and</text>
-<text x="46" y="162" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="12.5" fill="#1C1A17">official feeds</text>
-<line x1="201" y1="110" x2="221" y2="110" stroke="#1C1A17" stroke-width="1.6" marker-end="url(#a)"/>
-<rect x="224" y="40" width="168" height="140" rx="4" fill="#FFFFFF" stroke="#D8D2C4" stroke-width="1"/>
-<text x="240" y="86" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="38" font-weight="700" fill="#1C1A17">02</text>
-<line x1="240" y1="100" x2="280" y2="100" stroke="#1C1A17" stroke-width="1.4"/>
-<text x="240" y="124" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#1C1A17">SEAL</text>
-<text x="240" y="146" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="12.5" fill="#1C1A17">Exact bytes kept,</text>
-<text x="240" y="162" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="12.5" fill="#1C1A17">SHA-256 hashed</text>
-<line x1="395" y1="110" x2="415" y2="110" stroke="#1C1A17" stroke-width="1.6" marker-end="url(#a)"/>
-<rect x="418" y="40" width="168" height="140" rx="4" fill="#FFFFFF" stroke="#D8D2C4" stroke-width="1"/>
-<text x="434" y="86" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="38" font-weight="700" fill="#1C1A17">03</text>
-<line x1="434" y1="100" x2="474" y2="100" stroke="#1C1A17" stroke-width="1.4"/>
-<text x="434" y="124" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#1C1A17">TRIAGE</text>
-<text x="434" y="146" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="12.5" fill="#1C1A17">Deterministic gates,</text>
-<text x="434" y="162" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="12.5" fill="#1C1A17">same result every run</text>
-<line x1="589" y1="110" x2="609" y2="110" stroke="#1C1A17" stroke-width="1.6" marker-end="url(#a)"/>
-<rect x="612" y="40" width="168" height="140" rx="4" fill="#FFFFFF" stroke="#D8D2C4" stroke-width="1"/>
-<text x="628" y="86" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="38" font-weight="700" fill="#1C1A17">04</text>
-<line x1="628" y1="100" x2="668" y2="100" stroke="#1C1A17" stroke-width="1.4"/>
-<text x="628" y="124" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#1C1A17">INVESTIGATE</text>
-<text x="628" y="146" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="12.5" fill="#1C1A17">Evidence registered,</text>
-<text x="628" y="162" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="12.5" fill="#1C1A17">uncertainty shown</text>
-<line x1="783" y1="110" x2="803" y2="110" stroke="#1C1A17" stroke-width="1.6" marker-end="url(#a)"/>
-<rect x="806" y="40" width="168" height="140" rx="4" fill="#FFFFFF" stroke="#1C1A17" stroke-width="2.4"/>
-<rect x="811" y="45" width="158" height="130" rx="2" fill="none" stroke="#1C1A17" stroke-width="0.8"/>
-<text x="822" y="86" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="38" font-weight="700" fill="#1C1A17">05</text>
-<line x1="822" y1="100" x2="862" y2="100" stroke="#1C1A17" stroke-width="1.4"/>
-<text x="822" y="124" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#1C1A17">REVIEW</text>
-<text x="822" y="146" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="12.5" fill="#1C1A17">Human sign-off,</text>
-<text x="822" y="162" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="12.5" fill="#1C1A17">sources and reply checked</text>
-<text x="890.0" y="200" text-anchor="middle" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="10.5" font-weight="700" letter-spacing="2" fill="#1C1A17">▲ THE ONLY WAY OUT</text>
-<line x1="977" y1="110" x2="997" y2="110" stroke="#1C1A17" stroke-width="1.6" marker-end="url(#a)"/>
-<rect x="1000" y="40" width="168" height="140" rx="4" fill="#FFFFFF" stroke="#D8D2C4" stroke-width="1"/>
-<text x="1016" y="86" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="38" font-weight="700" fill="#1C1A17">06</text>
-<line x1="1016" y1="100" x2="1056" y2="100" stroke="#1C1A17" stroke-width="1.4"/>
-<text x="1016" y="124" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#1C1A17">PUBLISH</text>
-<text x="1016" y="146" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="12.5" fill="#1C1A17">Signed records only,</text>
-<text x="1016" y="162" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="12.5" fill="#1C1A17">audit trail kept</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210">
+<title>[The Six Stages] collect, seal, triage, investigate, review, release</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9FB0C6"/></marker></defs>
+<rect width="1200" height="210" rx="10" fill="#0E1B2C"/>
+<text x="30" y="26" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#9FB0C6">automation prepares · a person decides</text>
+<rect x="30" y="40" width="168" height="140" rx="6" fill="#16263B" stroke="#2A3E59" stroke-width="1"/>
+<text x="46" y="84" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="30" font-weight="700" fill="#F2F4F7">01</text>
+<text x="46" y="120" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.6" fill="#F2F4F7">COLLECT</text>
+<text x="46" y="144" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12.5" fill="#9FB0C6">Public records and</text>
+<text x="46" y="161" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12.5" fill="#9FB0C6">official feeds</text>
+<line x1="201" y1="110" x2="221" y2="110" stroke="#9FB0C6" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="224" y="40" width="168" height="140" rx="6" fill="#16263B" stroke="#2A3E59" stroke-width="1"/>
+<text x="240" y="84" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="30" font-weight="700" fill="#F2F4F7">02</text>
+<text x="240" y="120" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.6" fill="#F2F4F7">SEAL</text>
+<text x="240" y="144" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12.5" fill="#9FB0C6">Exact bytes kept,</text>
+<text x="240" y="161" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12.5" fill="#9FB0C6">SHA-256 hashed</text>
+<line x1="395" y1="110" x2="415" y2="110" stroke="#9FB0C6" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="418" y="40" width="168" height="140" rx="6" fill="#16263B" stroke="#2A3E59" stroke-width="1"/>
+<text x="434" y="84" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="30" font-weight="700" fill="#F2F4F7">03</text>
+<text x="434" y="120" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.6" fill="#F2F4F7">TRIAGE</text>
+<text x="434" y="144" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12.5" fill="#9FB0C6">Deterministic gates,</text>
+<text x="434" y="161" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12.5" fill="#9FB0C6">same result every run</text>
+<line x1="589" y1="110" x2="609" y2="110" stroke="#9FB0C6" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="612" y="40" width="168" height="140" rx="6" fill="#16263B" stroke="#2A3E59" stroke-width="1"/>
+<text x="628" y="84" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="30" font-weight="700" fill="#F2F4F7">04</text>
+<text x="628" y="120" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.6" fill="#F2F4F7">INVESTIGATE</text>
+<text x="628" y="144" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12.5" fill="#9FB0C6">Evidence registered,</text>
+<text x="628" y="161" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12.5" fill="#9FB0C6">uncertainty shown</text>
+<line x1="783" y1="110" x2="803" y2="110" stroke="#9FB0C6" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="806" y="40" width="168" height="140" rx="6" fill="#16263B" stroke="#F28C28" stroke-width="2.4"/>
+<text x="822" y="84" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="30" font-weight="700" fill="#F28C28">05</text>
+<text x="822" y="120" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.6" fill="#F2F4F7">REVIEW</text>
+<text x="822" y="144" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12.5" fill="#9FB0C6">Human sign-off,</text>
+<text x="822" y="161" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12.5" fill="#9FB0C6">sources and reply checked</text>
+<text x="890.0" y="202" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#F28C28">the only way through</text>
+<line x1="977" y1="110" x2="997" y2="110" stroke="#9FB0C6" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="1000" y="40" width="168" height="140" rx="6" fill="#16263B" stroke="#2A3E59" stroke-width="1"/>
+<text x="1016" y="84" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="30" font-weight="700" fill="#F2F4F7">06</text>
+<text x="1016" y="120" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.6" fill="#F2F4F7">RELEASE</text>
+<text x="1016" y="144" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12.5" fill="#9FB0C6">Signed records only,</text>
+<text x="1016" y="161" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12.5" fill="#9FB0C6">audit trail kept</text>
 </svg>
