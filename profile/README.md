@@ -1,4 +1,4 @@
-<img src="assets/nameplate.svg" alt="[CLS-1000] GitHub account of ominous-22: tools, engines and research. [SPEC-1] [gatepost] [proc_track] [threat-signal-console] [swp]" width="100%">
+<img src="assets/nameplate.svg" alt="[Cache-22] CLS-1000 · ominous-22: tools, engines and research. [SPEC-1] [gatepost] [proc_track] [threat-signal-console] [swp]" width="100%">
 
 CLS-1000 turns public records into traceable civic briefings. It collects primary sources, seals the exact bytes it received, runs deterministic verification gates, and requires a documented human sign-off before anything is published.
 

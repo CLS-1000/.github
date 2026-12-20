@@ -39,15 +39,15 @@ REPOS = ["[SPEC-1]", "[gatepost]", "[proc_track]", "[threat-signal-console]", "[
 def nameplate(W=1200, H=260, big=96, ty=128, sub=19, rep=16):
     grid = "".join(f'<line x1="{x}" y1="0" x2="{x}" y2="{H}"/>' for x in range(40, W, 40))
     grid += "".join(f'<line x1="0" y1="{y}" x2="{W}" y2="{y}"/>' for y in range(40, H, 40))
-    t_w = width("[CLS-1000]", "display", big, 2)
-    a = "github account of "; b = "ominous-22"; c = " · tools, engines and research"
+    t_w = width("[Cache-22]", "display", big, 2)
+    a = "CLS-1000 · "; b = "ominous-22"; c = " · tools, engines and research"
     x2 = 80 + width(a, "mono", sub); x3 = x2 + width(b, "mono", sub)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img">
-  <title>[CLS-1000] GitHub account of ominous-22: tools, engines and research</title>
+  <title>[Cache-22] CLS-1000 · ominous-22: tools, engines and research</title>
   <rect width="{W}" height="{H}" rx="10" fill="{NAVY}"/>
   <g stroke="{RULE}" stroke-width="1" opacity="0.45">{grid}</g>
   <rect x="48" y="{ty-big*0.74}" width="8" height="{big*0.78}" fill="{ACCENT}"/>
-  {text(76, ty, "[CLS-1000]", "display", big, WHITE, ls=2)}
+  {text(76, ty, "[Cache-22]", "display", big, WHITE, ls=2)}
   {text(80, ty+big*0.52, a, "mono", sub, MIST)}{text(x2, ty+big*0.52, b, "mono", sub, ACCENT)}{text(x3, ty+big*0.52, c, "mono", sub, MIST)}
   <line x1="48" y1="{H-58}" x2="{W-48}" y2="{H-58}" stroke="{RULE}" stroke-width="1"/>
   {text(48, H-26, "   ".join(REPOS), "mono", rep, FROST)}
