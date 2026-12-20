@@ -71,7 +71,7 @@ Every correction and retraction is listed on the [Notitia Civica corrections pag
 
 ### [Contributing]
 
-Open an issue for factual corrections, false-positive reports, and system defects. Report security problems privately through GitHub's private vulnerability reporting on the affected repository, never in a public issue. Do not post credentials or evidence files in issues or pull requests.
+Open an issue for factual corrections, false-positive reports, and system defects; each repository offers a form for each. Report security problems privately, as the [security policy](https://github.com/CLS-1000/.github/blob/main/SECURITY.md) explains, never in a public issue. Do not post credentials or evidence files in issues or pull requests. See the [contributing guide](https://github.com/CLS-1000/.github/blob/main/CONTRIBUTING.md) and [code of conduct](https://github.com/CLS-1000/.github/blob/main/CODE_OF_CONDUCT.md).
 
 Suggested topics: `osint` · `public-records` · `civic-tech` · `journalism` · `legislative-intelligence` · `human-in-the-loop` · `evidence-integrity` · `audit-trail` · `deterministic-verification` · `python` · `fastapi`
 
