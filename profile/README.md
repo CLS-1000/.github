@@ -1,10 +1,10 @@
 <img src="assets/nameplate.svg" alt="[Cache-22] CLS-1000 · ominous-22: tools, engines and research. [SPEC-1] [gatepost] [proc_track] [threat-signal-console] [swp]" width="100%">
 
-CLS-1000 turns public records into traceable civic briefings. It collects primary sources, seals the exact bytes it received, runs deterministic verification gates, and requires a documented human sign-off before anything is published.
+The system turns public records into traceable civic briefings. It collects primary sources, seals the exact bytes it received, runs deterministic verification gates, and requires a documented human sign-off before anything is published.
 
 ### [How the System Fits Together]
 
-<img src="system-diagram.svg" alt="CLS-1000 system diagram: public sources to collectors to the editorial desk, human sign-off, then the public site" width="100%">
+<img src="system-diagram.svg" alt="System diagram: public sources to collectors to the editorial desk, human sign-off, then the public site" width="100%">
 
 Solid arrows carry records. The dashed lines are advisory: the local model writes notes but never decides what passes. Nothing reaches the public site without the human sign-off.
 

@@ -1,9 +1,9 @@
-# [How CLS-1000 and Notitia Civica Work]
+# [How the System and Notitia Civica Work]
 
 > [!NOTE]
 > This repository holds the [CLS-1000 organization profile](profile/README.md) and the shared defaults that apply to every CLS-1000 repository that does not set its own: the [security policy](SECURITY.md), [contributing guide](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), [support guide](SUPPORT.md), issue forms and pull request template. This page explains how the system works.
 
-CLS-1000 is built around a strict separation between automated collection, deterministic verification, and human-approved publishing. No automated script, rule engine, or local language model is ever permitted to publish directly to a public surface. Every record moves through verifiable custody, explicit gating, and an append-only audit trail before a human editor signs off on release.
+The system is built around a strict separation between automated collection, deterministic verification, and human-approved publishing. No automated script, rule engine, or local language model is ever permitted to publish directly to a public surface. Every record moves through verifiable custody, explicit gating, and an append-only audit trail before a human editor signs off on release.
 
 ## [1. End-to-End Civic Intelligence Pipeline]
 
