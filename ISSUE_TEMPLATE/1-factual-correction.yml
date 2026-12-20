@@ -1,0 +1,42 @@
+name: "[Factual Correction]"
+description: Report an error in published reporting or a brief.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: Corrections are recorded openly. Please cite the primary source that shows the error.
+  - type: input
+    id: link
+    attributes:
+      label: Link to the report
+      placeholder: https://cls-1000.github.io/notitia-civica-ux/...
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: What the report says
+      description: Quote the sentence or figure that is wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What the record actually shows
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source
+      description: A link to the official record, filing or document.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have not included private personal information or credentials.
+          required: true

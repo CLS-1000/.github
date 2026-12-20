@@ -1,12 +1,10 @@
-# [CLS-1000]
+<img src="assets/nameplate.svg" alt="[Cache-22] CLS-1000 · ominous-22: tools, engines and research. [SPEC-1] [gatepost] [proc_track] [threat-signal-console] [swp]" width="100%">
 
-## [Public-Interest Intelligence, With the Evidence Attached]
-
-CLS-1000 turns public records into traceable civic briefings. It collects primary sources, seals the exact bytes it received, runs deterministic verification gates, and requires a documented human sign-off before anything is published.
+The system turns public records into traceable civic briefings. It collects primary sources, seals the exact bytes it received, runs deterministic verification gates, and requires a documented human sign-off before anything is published.
 
 ### [How the System Fits Together]
 
-<img src="system-diagram.svg" alt="CLS-1000 system diagram: public sources to collectors to the editorial desk, human sign-off, then the public site" width="100%">
+<img src="system-diagram.svg" alt="System diagram: public sources to collectors to the editorial desk, human sign-off, then the public site" width="100%">
 
 Solid arrows carry records. The dashed lines are advisory: the local model writes notes but never decides what passes. Nothing reaches the public site without the human sign-off.
 
@@ -36,6 +34,8 @@ This is the inventory of the organization's public repositories, with their stat
 **Live vs. sample:** only signed reports on the [Notitia Civica site](https://cls-1000.github.io/notitia-civica-ux/) are live reporting. Briefs in SWITCHBOARD and repository samples are historical or sample material.
 
 ### [How It Works]
+
+<img src="assets/stages.svg" alt="The six stages: 01 collect, 02 seal, 03 triage, 04 investigate, 05 review (human sign-off, the only way through), 06 release" width="100%">
 
 1. **Collect**: public records and official source feeds
 2. **Seal**: preserve the exact source bytes and their SHA-256 hashes
@@ -71,7 +71,7 @@ Every correction and retraction is listed on the [Notitia Civica corrections pag
 
 ### [Contributing]
 
-Open an issue for factual corrections, false-positive reports, and system defects. Report security problems privately through GitHub's private vulnerability reporting on the affected repository, never in a public issue. Do not post credentials or evidence files in issues or pull requests.
+Open an issue for factual corrections, false-positive reports, and system defects; each repository offers a form for each. Report security problems privately, as the [security policy](https://github.com/CLS-1000/.github/blob/main/SECURITY.md) explains, never in a public issue. Do not post credentials or evidence files in issues or pull requests. See the [contributing guide](https://github.com/CLS-1000/.github/blob/main/CONTRIBUTING.md) and [code of conduct](https://github.com/CLS-1000/.github/blob/main/CODE_OF_CONDUCT.md).
 
 Suggested topics: `osint` · `public-records` · `civic-tech` · `journalism` · `legislative-intelligence` · `human-in-the-loop` · `evidence-integrity` · `audit-trail` · `deterministic-verification` · `python` · `fastapi`
 

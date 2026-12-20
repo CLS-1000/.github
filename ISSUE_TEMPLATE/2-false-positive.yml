@@ -1,0 +1,31 @@
+name: "[False Positive]"
+description: A tool flagged, scored or routed a record wrongly.
+title: "[False Positive] "
+labels: ["false-positive"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool and version
+      placeholder: spec-1 v0.8.0, threat-signal-console, gatepost...
+    validations:
+      required: true
+  - type: input
+    id: record
+    attributes:
+      label: Record or run ID
+      description: The record ID, brief ID or run ID, if you have one.
+  - type: textarea
+    id: flagged
+    attributes:
+      label: What the tool reported
+      description: The gate, score, tier or verdict it gave.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should have reported, and why
+      description: Cite the source or rule that shows the expected result.
+    validations:
+      required: true
