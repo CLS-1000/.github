@@ -1,6 +1,7 @@
-# [CLS-1000]
-
-## [Public-Interest Intelligence, With the Evidence Attached]
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg">
+  <img src="assets/masthead.svg" alt="[CLS-1000] Public-Interest Intelligence, With the Evidence Attached. Collect, seal, triage, investigate, review, publish." width="100%">
+</picture>
 
 CLS-1000 turns public records into traceable civic briefings. It collects primary sources, seals the exact bytes it received, runs deterministic verification gates, and requires a documented human sign-off before anything is published.
 
@@ -36,6 +37,11 @@ This is the inventory of the organization's public repositories, with their stat
 **Live vs. sample:** only signed reports on the [Notitia Civica site](https://cls-1000.github.io/notitia-civica-ux/) are live reporting. Briefs in SWITCHBOARD and repository samples are historical or sample material.
 
 ### [How It Works]
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stages-dark.svg">
+  <img src="assets/stages.svg" alt="The six stages: 01 collect, 02 seal, 03 triage, 04 investigate, 05 review (human sign-off, the only way out), 06 publish" width="100%">
+</picture>
 
 1. **Collect**: public records and official source feeds
 2. **Seal**: preserve the exact source bytes and their SHA-256 hashes
@@ -76,5 +82,13 @@ Open an issue for factual corrections, false-positive reports, and system defect
 Suggested topics: `osint` · `public-records` · `civic-tech` · `journalism` · `legislative-intelligence` · `human-in-the-loop` · `evidence-integrity` · `audit-trail` · `deterministic-verification` · `python` · `fastapi`
 
 ---
+
+<sub>**[About the Seal]** The hash on the masthead's seal is the SHA-256 of one sentence: *Nothing is published without a human sign-off.* Check it yourself:</sub>
+
+```sh
+printf '%s' 'Nothing is published without a human sign-off.' | sha256sum
+```
+
+<sub>It should start with `99067deabb3b`. Change one character and the hash changes completely. That is the same check every sealed record gets.</sub>
 
 *Last reviewed: 18 December 2026, against each repository's documentation, license, workflows and live site.*
