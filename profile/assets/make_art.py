@@ -55,15 +55,15 @@ def nameplate(W=1200, H=260, big=96, ty=128, sub=19, rep=16):
 </svg>'''
 
 STAGES = [("01","COLLECT","Public records and","official feeds"),
-          ("02","SEAL","Exact bytes kept,","SHA-256 hashed"),
-          ("03","TRIAGE","Deterministic gates,","same result every run"),
-          ("04","INVESTIGATE","Evidence registered,","uncertainty shown"),
-          ("05","REVIEW","Human sign-off,","sources, reply checked"),
-          ("06","RELEASE","Signed records only,","audit trail kept")]
+          ("02","TRIAGE","Four fixed checks,","weak leads held back"),
+          ("03","SEAL","Exact copy kept,","SHA-256 hashed"),
+          ("04","DRAFT","From sealed sources,","then rule-checked"),
+          ("05","REVIEW","The editor reads,","checks and signs"),
+          ("06","RELEASE","Signed stories only,","audit trail kept")]
 def strip():
     W, H, bw, gap, x0, y0 = 1200, 214, 168, 26, 30, 42
     g = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img">',
-         '<title>[The Six Stages] collect, seal, triage, investigate, review, release</title>',
+         '<title>[The Six Stages] collect, triage, seal, draft, review, release</title>',
          f'<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="{MIST}"/></marker></defs>',
          f'<rect width="{W}" height="{H}" rx="10" fill="{NAVY}"/>',
          text(x0, 27, "automation prepares · a person decides", "mono", 12, MIST)]

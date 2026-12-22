@@ -10,7 +10,7 @@
   <rect x="480" y="40" width="260" height="380" rx="8" fill="#FFFFFF" stroke="#1C1A17" stroke-dasharray="6 4"/>
   <rect x="780" y="40" width="200" height="300" rx="8" fill="#FFFFFF" stroke="#D8D2C4"/>
   <g font-size="13" font-weight="700" fill="#1C1A17" text-anchor="middle">
-    <text x="110" y="30">PUBLIC SOURCES</text><text x="340" y="30">COLLECTORS</text><text x="610" y="30">EDITORIAL DESK</text><text x="880" y="30">PUBLIC</text>
+    <text x="110" y="30">PUBLIC SOURCES</text><text x="340" y="30">COLLECTORS</text><text x="610" y="30">NEWSROOM</text><text x="880" y="30">PUBLIC</text>
   </g>
   <g font-size="12" fill="#1C1A17" text-anchor="middle">
     <rect x="35" y="60" width="150" height="44" rx="6" fill="#F7F4EC" stroke="#1C1A17"/><text x="110" y="86">Legislature and courts</text>
@@ -25,20 +25,20 @@
     <rect x="255" y="270" width="170" height="44" rx="6" fill="#F7F4EC" stroke="#1C1A17"/><text x="340" y="289" font-weight="700">threat-signal-console</text><text x="340" y="305">cyber triage</text>
   </g>
   <g font-size="12" fill="#1C1A17" text-anchor="middle">
-    <rect x="530" y="55" width="160" height="44" rx="6" fill="#F7F4EC" stroke="#1C1A17"/><text x="610" y="74" font-weight="700">Seal</text><text x="610" y="90">exact bytes + SHA-256</text>
-    <rect x="530" y="125" width="160" height="44" rx="6" fill="#F7F4EC" stroke="#1C1A17"/><text x="610" y="144" font-weight="700">Triage gates</text><text x="610" y="160">dedupe · authority · more</text>
-    <rect x="530" y="195" width="160" height="44" rx="6" fill="#F7F4EC" stroke="#1C1A17"/><text x="610" y="214" font-weight="700">Draft</text><text x="610" y="230">Brief · Dossier · Case File</text>
-    <rect x="530" y="265" width="160" height="44" rx="6" fill="#F7F4EC" stroke="#1C1A17"/><text x="610" y="284" font-weight="700">Publication gates</text><text x="610" y="300">citations · quotes · PII</text>
+    <rect x="530" y="55" width="160" height="44" rx="6" fill="#F7F4EC" stroke="#1C1A17"/><text x="610" y="74" font-weight="700">Triage</text><text x="610" y="90">4 fixed checks</text>
+    <rect x="530" y="125" width="160" height="44" rx="6" fill="#F7F4EC" stroke="#1C1A17"/><text x="610" y="144" font-weight="700">Seal</text><text x="610" y="160">exact copy + SHA-256</text>
+    <rect x="530" y="195" width="160" height="44" rx="6" fill="#F7F4EC" stroke="#1C1A17"/><text x="610" y="214" font-weight="700">Draft</text><text x="610" y="230">from sealed sources</text>
+    <rect x="530" y="265" width="160" height="44" rx="6" fill="#F7F4EC" stroke="#1C1A17"/><text x="610" y="284" font-weight="700">Rule checks</text><text x="610" y="300">quotes · sources · privacy</text>
     <rect x="530" y="335" width="160" height="44" rx="22" fill="#EA580C" stroke="#EA580C"/><text x="610" y="362" font-weight="700" fill="#FFFFFF">Human sign-off</text>
   </g>
   <g stroke="#1C1A17" stroke-width="1.5" marker-end="url(#a)">
     <line x1="610" y1="99" x2="610" y2="123"/><line x1="610" y1="169" x2="610" y2="193"/><line x1="610" y1="239" x2="610" y2="263"/><line x1="610" y1="309" x2="610" y2="333"/>
   </g>
   <g font-size="11" fill="#5C574F" text-anchor="middle">
-    <rect x="700" y="160" width="34" height="80" rx="6" fill="#FFFFFF" stroke="#8A847A" stroke-dasharray="4 3"/><text x="717" y="186">AI</text><text x="717" y="200">notes</text><text x="717" y="214">only</text>
+    <rect x="700" y="160" width="34" height="80" rx="6" fill="#FFFFFF" stroke="#8A847A" stroke-dasharray="4 3"/><text x="717" y="183">AI</text><text x="717" y="197">notes,</text><text x="717" y="211">drafts</text><text x="717" y="225">only</text>
   </g>
   <g stroke="#8A847A" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#g)" fill="none">
-    <line x1="700" y1="180" x2="692" y2="155"/><line x1="700" y1="220" x2="692" y2="220"/>
+    <path d="M717,160 C717,110 712,85 692,82"/><line x1="700" y1="220" x2="692" y2="220"/>
   </g>
   <g font-size="12" fill="#1C1A17" text-anchor="middle">
     <rect x="795" y="165" width="170" height="60" rx="6" fill="#F7F4EC" stroke="#1C1A17"/><text x="880" y="189" font-weight="700">notitia-civica-ux</text><text x="880" y="206">reports + Oregon tracker</text>
@@ -49,5 +49,5 @@
     <path d="M690,357 C760,357 760,195 793,195"/>
   </g>
   <text x="770" y="370" font-size="11" font-weight="700" fill="#1C1A17">signed only</text>
-  <text x="20" y="432" font-size="11" fill="#5C574F">Solid arrows carry records. Dashed: advisory model notes, never a decision. Nothing reaches the public site without the human sign-off.</text>
+  <text x="20" y="432" font-size="11" fill="#5C574F">Solid arrows carry records. Dashed: AI may add notes or write a first draft. No story reaches the public site without the human sign-off.</text>
 </svg>

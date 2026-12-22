@@ -1,92 +1,105 @@
 # [How the System and Notitia Civica Work]
 
 > [!NOTE]
-> This repository holds the [CLS-1000 organization profile](profile/README.md) and the shared defaults that apply to every CLS-1000 repository that does not set its own: the [security policy](SECURITY.md), [contributing guide](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), [support guide](SUPPORT.md), issue forms and pull request template. This page explains how the system works.
+> New here? Start with the [organization profile](profile/README.md). It explains the project in plain words and lists every public repository. This page is the more technical version.
+>
+> This repository also holds the shared defaults for every CLS-1000 repository that does not set its own: the [security policy](SECURITY.md), [contributing guide](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), [support guide](SUPPORT.md), issue forms and pull request template.
 
-The system is built around a strict separation between automated collection, deterministic verification, and human-approved publishing. No automated script, rule engine, or local language model is ever permitted to publish directly to a public surface. Every record moves through verifiable custody, explicit gating, and an append-only audit trail before a human editor signs off on release.
+Software collects and checks. A person decides. No script, rule or AI model can publish a story: every story goes through the same steps and needs the editor's signature.
 
-## [1. End-to-End Civic Intelligence Pipeline]
-
-```mermaid
-flowchart LR
-    A["Primary Sources<br/>(CISA KEV, SEC, CFTC, Civic Feeds)"] --> B["Custody & Sealing<br/>(SHA-256 Digest + Evidence Pack)"]
-    B --> C["Deterministic Triage & Gates<br/>(Explicit Thresholds + Scoring)"]
-    C -->|Passed| D["Human Editorial Sign-Off<br/>(5-Check Verification)"]
-    C -->|Failed Gate| E["Research Queue<br/>(Needs Primary Source)"]
-    D --> F["Public Site & Portal<br/>(notitia-civica-ux / CLS-1000.github.io)"]
-```
-
-### [How Each Stage Operates]
-
-#### [Primary-Source Ingestion]
-
-Public feeds are polled directly from authoritative sources — including CISA Known Exploited Vulnerabilities (KEV) and STIX 2.1 threat feeds, SEC EDGAR corporate filings (such as Form 8-K and Form 4), CFTC Commitments of Traders (COT) market reports, and state or federal public-disclosure registries.
-
-Upstream triage engines ([`spec-1`](https://github.com/CLS-1000/spec-1)) and domain adapters normalize incoming records into a standard envelope format while keeping collection completely decoupled from publishing.
-
-#### [Custody & SHA-256 Evidence Sealing]
-
-Before any analysis or summarization runs, the raw primary-source document (HTML, XML, JSON, or PDF) is fetched and sealed into an evidence pack.
-
-Authentication headers or API credentials used to retrieve a feed are stripped prior to sealing so no operational secrets enter the evidence store.
-
-Each fetched payload is hashed with SHA-256, binding the exact retrieved bytes, timestamp, and source URL together so downstream reviewers can verify that a published claim matches the original source at the time of capture.
-
-#### [Deterministic Triage & Gate Routing]
-
-Incoming envelopes pass through explicit, reproducible thresholds rather than opaque scoring.
-
-**Rule-only leads never auto-publish:** any signal flagged solely by a heuristic or rule—or any secondary-source summary lacking primary-document corroboration—is automatically diverted into a Research Queue flagged for primary-source verification.
-
-When compiling cross-domain briefings (such as the World State Brief), selection follows a two-pass diversity rule: first guaranteeing balanced representation across distinct civic, economic, and security domains, then filling remaining slots by recency and signal score while stripping restricted or editor-only metadata.
-
-#### [Human Editorial Sign-Off]
-
-Advancing a record to public status requires an explicit, five-part editorial sign-off covering:
-
-- **Sources read:** primary documents inspected directly.
-- **Legal review:** factual framing and attribution checked.
-- **Quotes verified:** any direct quotation matched verbatim to the sealed source.
-- **Fairness review:** nonpartisan, descriptive tone confirmed.
-- **Plain-language review:** headline, deck, and summary verified for clarity without speculation.
-
-## [2. Signal Triage & Cryptographic Audit Chain (threat-signal-console & gatepost)]
-
-```mermaid
-flowchart TD
-    S["Incoming Signal<br/>(CISA KEV / STIX 2.1)"] --> G1["Gate 1: Source & Schema<br/>Validate structure and provenance"]
-    G1 --> G2["Gate 2: Authority & Corroboration<br/>Require primary-source backing"]
-    G2 --> G3["Gate 3: Threshold & Scoring<br/>Apply deterministic triage rules"]
-    G3 --> G4["Gate 4: Analyst Verdict<br/>Record WATCHED / DISMISSED / ESCALATED"]
-    G4 --> L["Hash-Chained Audit Log<br/>(Append-only provenance)"]
-    L --> V["Offline Verification (gatepost)<br/>Verify chain integrity"]
-```
-
-### [Why Four Gates and Hash-Chained Logs]
-
-**Transparent Gate Progression (threat-signal-console):** Rather than a black-box risk score, every incoming cyber or civic signal is evaluated across four discrete gates—schema validity, primary-source authority, deterministic threshold checks, and an explicit analyst verdict (WATCHED, DISMISSED, or ESCALATED).
-
-**Tamper-Evident Audit Trail:** Every gate evaluation and verdict appends a new record linked cryptographically to the previous event's hash. Modifying or deleting an earlier decision invalidates every subsequent link in the chain.
-
-**Offline Chain Verification (gatepost):** Anyone with the exported audit log can run offline verification to confirm that the entire provenance chain is intact and free of gaps or silent edits—independent of the live server.
-
-**State & Procedural Tracking (proc_track):** Tracks legislative, regulatory, and procedural state changes over time so status transitions remain reproducible.
-
-## [3. Single-Writer Publishing & CI Verification (notitia-civica-ux & CLS-1000.github.io)]
+## [1. From Public Source to Published Story]
 
 ```mermaid
 flowchart LR
-    E["1. Export & Preflight<br/>Verify 5/5 sign-off checks"] --> B["2. Static Build<br/>Compile Astro site"]
-    B --> C["3. Sync & Copy<br/>Update public branch"]
-    C --> P["4. Publish & CI Gates<br/>Push + GitHub Actions deploy"]
+    A["Public sources"] --> B["Collectors<br/>(spec-1, proc_track, gatepost,<br/>threat-signal-console)"]
+    B --> C["Triage<br/>(4 fixed checks)"]
+    C -->|Primary source| D["Seal<br/>(exact copy + SHA-256)"]
+    C -->|News coverage only| E["Research queue<br/>(needs a primary source)"]
+    E -->|Primary source found| D
+    D --> F["Draft + rule checks"]
+    F --> G["Editor signs<br/>(5 confirmations)"]
+    G --> H["Public site<br/>(notitia-civica-ux)"]
 ```
 
-### [How Public Releases Are Protected]
+### [Collect]
 
-**Single-Writer Architecture:** Only one designated publishing desk can export verified stories to notitia-civica-ux. Upstream collection engines have zero write access to public repositories.
+[`spec-1`](https://github.com/CLS-1000/spec-1) reads news and official feeds. The newsroom also has its own collectors for sources such as SEC EDGAR filings and CFTC trading reports. Every tool hands its records over as data, and the newsroom never runs another tool's code.
 
-**Fail-Closed Export Preflight:** Before any build starts, the exporter checks every queued public article. If even one required editorial check is incomplete, the deploy halts immediately and leaves the live site untouched.
+### [Triage]
 
-**Static Site Generation:** Verified stories, briefs, and structured feeds are compiled into static assets via Astro, eliminating runtime database exposure on the public web tier.
+Each lead goes through four checks, in this order:
 
-**Automated CI Gates:** Every push to the public site triggers GitHub Actions checks to validate build integrity, routing, and schema compliance before CLS-1000.github.io and notitia-civica-ux update live.
+1. **Duplicate:** have we already seen it?
+2. **Authority:** how trustworthy is the source?
+3. **Corroboration:** does anything back it up?
+4. **Freshness and anomaly:** is it recent, or unusual?
+
+A local AI model may add notes for the editor. It has no effect on whether a lead passes. Leads backed only by secondary sources go to a research queue until someone finds the original record.
+
+### [Seal]
+
+The newsroom saves the exact bytes of each source and records their SHA-256 hash, the address and the time. A later change to the file no longer matches the hash. This proves the copy is unchanged. It does not prove the source was right.
+
+### [Draft and Check]
+
+Claude may write a first draft, or the editor can. Fixed rules then check the quotes, citations, mix of sources, loaded language and private information. No AI model is involved in these checks, and any problem blocks the story.
+
+### [Sign Off]
+
+The editor confirms five things before signing:
+
+- **Sources read:** every cited primary source was read.
+- **Quotes verified:** every quote was checked against its source.
+- **Fairness reviewed:** the people in the story were treated fairly and given context.
+- **Legal reviewed:** private information and defamation risk were reviewed.
+- **Plain language reviewed:** the summary is free of insider jargon.
+
+The rule checks run again at the moment of signing.
+
+## [2. Two Tools With Tamper-Evident Records]
+
+### [threat-signal-console: Sorting Cyber Threat Reports]
+
+[`threat-signal-console`](https://github.com/CLS-1000/threat-signal-console) reads the CISA Known Exploited Vulnerabilities list and STIX 2.1 feeds. It groups reports about the same subject and scores each group on four gates.
+
+```mermaid
+flowchart LR
+    S["Reports on one subject<br/>(CISA KEV / STIX 2.1)"] --> G["Four gates<br/>volume · velocity ·<br/>credibility · novelty"]
+    G --> R["Result<br/>escalated · watched · dropped"]
+    R --> V["Analyst verdict<br/>threat · noise · wrong tier"]
+    R --> L["Hash-chained log"]
+    V --> L
+```
+
+| Gate | What it asks |
+| --- | --- |
+| Volume | Is there enough reporting to pay attention to? |
+| Velocity | Is reporting speeding up right now? |
+| Credibility | How far can the sources be trusted? |
+| Novelty | Does this add anything new? |
+
+Each log entry includes the hash of the entry before it, so editing, removing or reordering an entry breaks the chain. The tool's own `verify` command checks this.
+
+### [gatepost: Signed Decisions]
+
+[`gatepost`](https://github.com/CLS-1000/gatepost) is a separate tool with its own record format. It writes a decision to an append-only chain before the action goes ahead, and seals the chain with an Ed25519 signature. Anyone with the published key can check a chain offline with one Python file.
+
+### [proc_track: Checking the Oregon Legislature's Records]
+
+[`proc_track`](https://github.com/CLS-1000/proc_track) isn't a tamper-evident log, but it feeds the same newsroom. It replays each Oregon bill's history and checks that every step was allowed under chamber procedure. When it can't explain a history, it stops and says why.
+
+## [3. How Publishing Is Protected]
+
+```mermaid
+flowchart LR
+    P["1. Preflight<br/>every story is signed"] --> E["2. Export<br/>signed stories only"]
+    E --> B["3. Build<br/>and check internal links"]
+    B --> C["4. Copy and push<br/>to notitia-civica-ux"]
+```
+
+- **One way out.** Stories reach the public site only through the newsroom's publish step. `spec-1` does not publish to it.
+- **Any failure stops the run.** An unsigned story, or one edited after signing, stops publishing.
+- **Plain files.** The public site is static and built with Astro. Readers never touch the newsroom's database.
+- **Tested before release.** The [newsroom repository](https://github.com/CLS-1000/notitia-civica-newsroom) tests the site's build, links, color contrast, page size and accessibility on GitHub.
+
+GitHub Pages serves the result at [cls-1000.github.io/notitia-civica-ux](https://cls-1000.github.io/notitia-civica-ux/).
