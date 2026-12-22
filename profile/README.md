@@ -108,7 +108,7 @@ Found a mistake in a story? [Open an issue](https://github.com/CLS-1000/notitia-
 
 - **Bugs and wrong results:** open an issue on the repository where you found the problem. The [contributing guide](https://github.com/CLS-1000/.github/blob/main/CONTRIBUTING.md) explains what is accepted.
 - **Security problems:** report them privately, as the [security policy](https://github.com/CLS-1000/.github/blob/main/SECURITY.md) explains. Please don't open a public issue.
-- **Using the code:** being able to read the code doesn't make it open source. Most of these projects are all rights reserved. [`threat-signal-console`](https://github.com/CLS-1000/threat-signal-console) is open source under Apache 2.0. Check each repository's license first.
+- **Using the code:** © Matthew J. Lakamp. All rights reserved, unless a repository's license says otherwise. The code is public so you can read it and check the results. That doesn't make it open source.
 
 ---
 
