@@ -1,4 +1,4 @@
-<img src="assets/nameplate.svg" alt="[Cache-22] CLS-1000 · ominous-22: tools, engines and research. [SPEC-1] [gatepost] [proc_track] [threat-signal-console] [swp]" width="100%">
+<img src="assets/nameplate.svg" alt="[switchboard] CLS-1000 · ominous-22: tools, engines and research. [SPEC-1] [gatepost] [proc_track] [threat-signal-console] [swp]" width="100%">
 
 **These tools read public records, keep proof of what the records said, and help one editor turn them into news you can check for yourself.** The news is published as [Notitia Civica](https://cls-1000.github.io/notitia-civica-ux/). Software does the collecting and checking. A person signs every story before it goes out.
 
