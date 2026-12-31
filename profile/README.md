@@ -35,7 +35,7 @@
 | Repository | What it does | Where it stands |
 | --- | --- | --- |
 | [`spec-1`](https://github.com/CLS-1000/spec-1) | Finds leads. It reads more than 60 news and official feeds and scores each item on credibility, volume, velocity (how recent it is) and novelty. | Beta. Collects and scores daily; deeper analysis is run by hand. |
-| [`proc_track`](https://github.com/CLS-1000/proc_track) | Replays the history of Oregon bills and checks that each step was allowed under the legislature's own rules. | Working. Covers four regular sessions; one falls short of its own quality test, and its README says so. |
+| [`proc_track`](https://github.com/CLS-1000/proc_track) | Replays the history of Oregon bills and checks each step against our map of how bills move through each chamber. | Working. Covers four regular sessions; one falls short of its own quality test, and its README says so. |
 | [`gatepost`](https://github.com/CLS-1000/gatepost) | Keeps a signed record of decisions and findings that can't be changed without it showing. Anyone can check a record offline. | Working command-line tool. |
 | [`threat-signal-console`](https://github.com/CLS-1000/threat-signal-console) | Sorts cyber threat reports into escalated, watched or dropped, and shows why. | Working on one computer. It has no login, so it isn't ready to be hosted. |
 | [`notitia-civica-newsroom`](https://github.com/CLS-1000/notitia-civica-newsroom) | The newsroom itself: triage, sealed sources, drafting, checks and sign-off. | In use. Runs on the editor's own computer. |

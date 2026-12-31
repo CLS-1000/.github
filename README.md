@@ -86,7 +86,7 @@ Each log entry includes the hash of the entry before it, so editing, removing or
 
 ### [proc_track: Checking the Oregon Legislature's Records]
 
-[`proc_track`](https://github.com/CLS-1000/proc_track) isn't a tamper-evident log, but it feeds the same newsroom. It replays each Oregon bill's history and checks that every step was allowed under chamber procedure. When it can't explain a history, it stops and says why.
+[`proc_track`](https://github.com/CLS-1000/proc_track) isn't a tamper-evident log, but it feeds the same newsroom. It replays each Oregon bill's history and checks every step against our map of how bills move through each chamber. When it can't explain a history, it stops and says why.
 
 ## [3. How Publishing Is Protected]
 
